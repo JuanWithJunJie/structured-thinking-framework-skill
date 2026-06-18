@@ -1,0 +1,7 @@
+interface:
+  display_name: "Structured Thinking Framework"
+  short_description: "Structure messy Chinese notes, reports, decisions, and retrospectives."
+  default_prompt: "请使用结构化思维框架整理下面的内容。"
+
+policy:
+  allow_implicit_invocation: true

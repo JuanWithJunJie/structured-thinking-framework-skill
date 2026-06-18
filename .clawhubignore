@@ -1,0 +1,11 @@
+.git/
+.DS_Store
+.env
+.superpowers/
+*.pdf
+references/sources/
+*.log
+*.skill
+dist/
+node_modules/
+__pycache__/

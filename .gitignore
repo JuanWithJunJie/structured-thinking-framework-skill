@@ -1,0 +1,14 @@
+.DS_Store
+.env
+.superpowers/
+
+# Source materials are intentionally not redistributed.
+*.pdf
+references/sources/
+
+# Generated/local artifacts.
+*.log
+*.skill
+dist/
+node_modules/
+__pycache__/
